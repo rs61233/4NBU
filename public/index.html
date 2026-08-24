@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4NBU Play — Call & Tela</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span>4</span>NBU <b>PLAY</b></div>
+    <div class="owner">👑 DONO: 4NBU</div>
+    <button class="new-room" id="createBtn">＋ Criar sala</button>
+    <div class="label">SUA SALA</div>
+    <div class="room-card" id="roomCard">Nenhuma sala</div>
+    <div class="side-bottom">🎮 Jogue junto<br>🎙️ Converse em call<br>🖥️ Transmita sua tela</div>
+  </aside>
+
+  <main class="main">
+    <header>
+      <div>
+        <div class="eyebrow">SALA</div>
+        <h1 id="roomTitle">4NBU Play</h1>
+      </div>
+      <div class="status" id="status">● Offline</div>
+    </header>
+
+    <section class="welcome" id="welcome">
+      <div class="logo-big">4N</div>
+      <h2>Jogue, converse e compartilhe a tela.</h2>
+      <p>Crie uma sala e envie o código para seus amigos.</p>
+      <div class="join">
+        <input id="name" placeholder="Seu nome" maxlength="24">
+        <input id="room" placeholder="Código da sala">
+        <button id="joinBtn">Entrar na sala</button>
+      </div>
+    </section>
+
+    <section class="call hidden" id="call">
+      <div class="top-actions">
+        <div class="code">Código: <strong id="code"></strong></div>
+        <button id="copyBtn">🔗 Copiar convite</button>
+      </div>
+
+      <div class="stage">
+        <div class="screen">
+          <div class="screen-placeholder" id="screenPlaceholder">
+            <div class="monitor">🖥️</div>
+            <strong>Ninguém está transmitindo</strong>
+            <span>Quando alguém compartilhar a tela, ela aparecerá aqui.</span>
+          </div>
+          <video id="screenVideo" autoplay playsinline></video>
+        </div>
+        <div class="participants" id="participants"></div>
+      </div>
+
+      <div class="controls">
+        <button id="micBtn">🎙️ Microfone</button>
+        <button id="screenBtn" class="primary">🖥️ Transmitir tela</button>
+        <button id="leaveBtn" class="danger">Sair</button>
+      </div>
+
+      <div class="chat">
+        <div class="chat-head">💬 Chat da sala</div>
+        <div class="messages" id="messages"></div>
+        <div class="chat-input"><input id="chatInput" placeholder="Digite uma mensagem..."><button id="sendBtn">Enviar</button></div>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "4nbu-play",
+  "version": "1.0.0",
+  "description": "4NBU Play - salas de voz e compartilhamento de tela",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "ws": "^8.18.0" }
+}
